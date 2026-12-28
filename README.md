@@ -192,3 +192,7 @@ clipedit/sheets.py   grids and contact sheets           clipedit/check.py    wha
 clipedit/track.py    follow points, fit a movement      clipedit/__main__.py the commands
 clipedit/draw.py     curves, fills, ink lines           example/, tests/
 ```
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
